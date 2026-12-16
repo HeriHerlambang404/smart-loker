@@ -1,0 +1,28 @@
+# Root prototype / build artifacts (only simulasi-loker-rfid & smartlocker-nfc-android are tracked)
+/node_modules/
+/.next/
+/out/
+/build/
+/coverage/
+/src/
+/nfc-receiver-pwa/
+/public/
+/tests/
+/AGENTS.md
+/eslint.config.mjs
+/next.config.ts
+/next-env.d.ts
+/package.json
+/package-lock.json
+/tsconfig.json
+/tsconfig.tsbuildinfo
+
+# Secrets, local state & Vercel link
+.env*
+!/.env.example
+!simulasi-loker-rfid/.env.example
+.vercel/
+.data/
+*.pem
+*.log
+.DS_Store
